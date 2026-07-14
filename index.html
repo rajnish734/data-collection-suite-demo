@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Data Collection Suite — End-to-End Demo</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <span class="site-title">Focus Tracking Research System</span>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Data Collection Suite — End-to-End Demo</h1>
+    <p>
+      Walkthrough of the iPad data collection app I designed and built for a real-time focus
+      tracking research system. Participants wore a wearable EEG headband while completing
+      interactive cognitive activities designed to modulate cognitive load during EEG streaming.
+    </p>
+    <p class="note">
+      Portfolio demo from a prior research system I built. Not associated with an active IRB study
+      or participant recruitment.
+    </p>
+
+    <section class="video-section">
+      <h2>Full Session Walkthrough</h2>
+      <p>
+        End-to-end progress through the Data Collection Suite: session setup, brainband connection,
+        and the full sequence of study activities.
+      </p>
+      <div class="video-wrapper">
+        <iframe
+          id="demo-video"
+          title="Data Collection Suite — End-to-End Demo"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="video-fallback">
+        If the player does not load,
+        <a href="https://youtu.be/3W-3k0QUKpY" target="_blank" rel="noopener noreferrer">watch on YouTube</a>.
+      </p>
+    </section>
+
+    <section class="highlights">
+      <h2>What this demo shows</h2>
+      <ul>
+        <li>Integrated iPad study app with multiple interactive cognitive tasks in one session</li>
+        <li>Real-time EEG data streaming from a wearable FRENZ headband</li>
+        <li>Study flow designed to vary cognitive load across games and exercises</li>
+        <li>End-to-end data collection workflow from setup through activity completion</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Focus Tracking Research System — Portfolio Demo</p>
+  </footer>
+
+  <script>
+    (function () {
+      var videoId = "3W-3k0QUKpY";
+      var fallbackOrigin = "https://rajnish734.github.io";
+      var origin =
+        window.location.protocol !== "file:" && window.location.origin
+          ? window.location.origin
+          : fallbackOrigin;
+      var iframe = document.getElementById("demo-video");
+      iframe.src =
+        "https://www.youtube-nocookie.com/embed/" +
+        videoId +
+        "?origin=" +
+        encodeURIComponent(origin) +
+        "&rel=0";
+    })();
+  </script>
+</body>
+</html>
